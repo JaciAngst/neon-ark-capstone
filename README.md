@@ -26,3 +26,7 @@ Full setup instructions, troubleshooting, and tips are in `docs/neon-ark-technic
 ## Author
 
 Jacquelynn Angst — Austin Community College District
+
+## AI Tool Acknowledgment
+
+This project was developed with assistance from Claude (Anthropic's AI assistant) used as a pair-programming and documentation partner. Claude helped with design discussions, debugging, code review, and drafting the technical documentation. All architectural decisions, code review, testing, and final implementation choices were made by the author. The technical document includes Claude.ai in its References section per APA 7 guidelines.
